@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Grill & Bistro",
+  "description": "A premium dining experience with modern flavors and a warm atmosphere. Book your table or order online today.",
+  "requestFramePermissions": ["geolocation"]
+}
